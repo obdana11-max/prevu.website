@@ -1,0 +1,6 @@
+{
+  "name": "PreVU",
+  "description": "Immersive 3D & Design",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
